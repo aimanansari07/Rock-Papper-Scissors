@@ -2,6 +2,8 @@ import random
 
 print("Welcome to Rock, Paper, Scissors!")
 
+print("Created by Aiman Ansari")
+
 while True:
     # Get user's choice
     user_choice = input("Enter your choice (rock, paper, scissors) or 'quit' to exit: ").lower()
